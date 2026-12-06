@@ -1,0 +1,4 @@
+# Copy to .dev.vars for local Cloudflare Worker development (`wrangler dev`)
+DATABASE_URL=
+ADMIN_API_TOKEN=
+ENVIRONMENT=development
